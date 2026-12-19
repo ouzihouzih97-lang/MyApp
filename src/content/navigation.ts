@@ -1,0 +1,41 @@
+export const siteNavigation = {
+  brand: {
+    name: "MyApp",
+    href: "/",
+  },
+  links: [
+    { label: "Fonctionnalités", href: "/#fonctionnalites" },
+    { label: "Comment ça marche", href: "/#comment-ca-marche" },
+    { label: "Tarifs", href: "/#tarifs" },
+    { label: "FAQ", href: "/#faq" },
+  ],
+  cta: {
+    label: "Commencer gratuitement",
+    href: "/#inscription",
+  },
+} as const;
+
+// CONTENU PROVISOIRE : pages légales et réseaux sociaux pas encore disponibles.
+// À remplacer par les vrais liens avant la mise en production.
+export const siteFooter = {
+  description:
+    "Vos ventes, votre stock et vos clients réunis dans une application simple, utilisable depuis votre téléphone.",
+  linksTitle: "Navigation",
+  legal: {
+    title: "Légal",
+    items: [
+      "Mentions légales",
+      "Politique de confidentialité",
+      "Conditions générales d'utilisation",
+    ],
+    note: "Pages légales en préparation.",
+  },
+  social: {
+    title: "Réseaux sociaux",
+    // Les logos officiels sont affichés ; les liens seront ajoutés dès l'ouverture des comptes.
+    networks: ["X", "Instagram"],
+    note: "Liens à venir dès l'ouverture de nos pages.",
+  },
+  tagline: "Pensée pour les commerçants sénégalais.",
+  copyright: "Tous droits réservés.",
+} as const;
