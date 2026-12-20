@@ -20,27 +20,21 @@ import { cn } from "@/lib/utils";
 const stepStyles = [
   {
     icon: Store,
-    panel: "bg-indigo-50/80 dark:bg-indigo-500/10",
-    iconBox:
-      "text-indigo-600 ring-indigo-200/70 dark:text-indigo-400 dark:ring-indigo-500/30",
-    badge:
-      "bg-indigo-500/10 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300",
+    panel: "bg-brand/[0.06] dark:bg-brand-ink/10",
+    iconBox: "text-brand-ink ring-brand/20 dark:ring-brand-ink/25",
+    badge: "bg-brand/10 text-brand-ink dark:bg-brand-ink/15",
   },
   {
     icon: ShoppingCart,
-    panel: "bg-violet-50/80 dark:bg-violet-500/10",
-    iconBox:
-      "text-violet-600 ring-violet-200/70 dark:text-violet-400 dark:ring-violet-500/30",
-    badge:
-      "bg-violet-500/10 text-violet-700 dark:bg-violet-500/15 dark:text-violet-300",
+    panel: "bg-brand/[0.06] dark:bg-brand-ink/10",
+    iconBox: "text-brand-ink ring-brand/20 dark:ring-brand-ink/25",
+    badge: "bg-brand/10 text-brand-ink dark:bg-brand-ink/15",
   },
   {
     icon: ChartNoAxesColumnIncreasing,
-    panel: "bg-sky-50/80 dark:bg-sky-500/10",
-    iconBox:
-      "text-sky-600 ring-sky-200/70 dark:text-sky-400 dark:ring-sky-500/30",
-    badge:
-      "bg-sky-500/10 text-sky-700 dark:bg-sky-500/15 dark:text-sky-300",
+    panel: "bg-brand/[0.06] dark:bg-brand-ink/10",
+    iconBox: "text-brand-ink ring-brand/20 dark:ring-brand-ink/25",
+    badge: "bg-brand/10 text-brand-ink dark:bg-brand-ink/15",
   },
 ] as const;
 
@@ -60,7 +54,7 @@ export function Solution() {
             className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.5rem] lg:leading-[1.12]"
           >
             {title.lead}{" "}
-            <span className="bg-linear-to-r from-indigo-600 via-violet-600 to-sky-500 bg-clip-text text-transparent dark:from-indigo-400 dark:via-violet-400 dark:to-sky-300">
+            <span className="text-brand-ink">
               {title.highlight}
             </span>
           </h2>
@@ -126,7 +120,7 @@ export function Solution() {
             size="lg"
             nativeButton={false}
             render={<a href={cta.href} />}
-            className="h-12 gap-2 rounded-full px-7 text-sm font-semibold shadow-lg shadow-indigo-600/20 dark:shadow-indigo-950/40"
+            className="h-12 gap-2 rounded-full px-7 text-sm font-semibold shadow-lg shadow-primary/25 dark:shadow-primary/30"
           >
             {cta.label}
             <ArrowRight className="size-4" aria-hidden="true" />
@@ -135,7 +129,7 @@ export function Solution() {
           <p className="flex items-center gap-2 text-sm text-muted-foreground">
             <span
               aria-hidden="true"
-              className="flex size-5 shrink-0 items-center justify-center rounded-full bg-emerald-500/10 text-emerald-600 dark:bg-emerald-500/15 dark:text-emerald-400"
+              className="flex size-5 shrink-0 items-center justify-center rounded-full bg-growth/10 text-growth dark:bg-growth/15"
             >
               <Check className="size-3.5" strokeWidth={2.5} />
             </span>

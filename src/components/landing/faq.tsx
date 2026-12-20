@@ -26,7 +26,7 @@ export function Faq() {
             className="h-7 gap-1.5 rounded-full border-border/80 bg-background px-3 text-xs font-semibold text-muted-foreground"
           >
             <MessageCircleQuestion
-              className="text-indigo-600 dark:text-indigo-400"
+              className="text-brand-ink"
               aria-hidden="true"
             />
             {badge}
@@ -37,7 +37,7 @@ export function Faq() {
             className="mt-4 text-3xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.5rem] lg:leading-[1.12]"
           >
             {title.lead}{" "}
-            <span className="bg-linear-to-r from-indigo-600 via-violet-600 to-sky-500 bg-clip-text text-transparent dark:from-indigo-400 dark:via-violet-400 dark:to-sky-300">
+            <span className="text-brand-ink">
               {title.highlight}
             </span>
           </h2>
@@ -59,7 +59,7 @@ export function Faq() {
                 value={item.id}
                 className="border-border/60 px-3 sm:px-5"
               >
-                <AccordionTrigger className="cursor-pointer items-center gap-4 py-4 text-left text-[0.9375rem] leading-snug font-medium hover:text-indigo-700 hover:no-underline sm:py-5 sm:text-base dark:hover:text-indigo-300">
+                <AccordionTrigger className="cursor-pointer items-center gap-4 py-4 text-left text-[0.9375rem] leading-snug font-medium hover:text-brand-ink hover:no-underline sm:py-5 sm:text-base">
                   {item.question}
                 </AccordionTrigger>
                 <AccordionContent className="pb-4 text-sm leading-relaxed text-muted-foreground sm:pb-5 sm:text-[0.9375rem]">

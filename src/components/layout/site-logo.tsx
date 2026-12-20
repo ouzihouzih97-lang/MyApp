@@ -15,13 +15,13 @@ export function SiteLogo({ className, onClick }: SiteLogoProps) {
       href={siteNavigation.brand.href}
       onClick={onClick}
       className={cn(
-        "group inline-flex shrink-0 items-center gap-2.5 rounded-xl text-foreground outline-none focus-visible:ring-2 focus-visible:ring-ring/60",
+        "group inline-flex shrink-0 items-center gap-2.5 rounded-xl text-brand-ink outline-none focus-visible:ring-2 focus-visible:ring-ring/60",
         className,
       )}
     >
       <span
         aria-hidden="true"
-        className="flex size-8 items-center justify-center rounded-[0.65rem] bg-linear-to-br from-indigo-500 to-violet-600 text-white shadow-md shadow-indigo-500/25 transition-shadow group-hover:shadow-indigo-500/40"
+        className="flex size-8 items-center justify-center rounded-[0.65rem] bg-brand text-brand-foreground shadow-md shadow-brand/25 transition-shadow group-hover:shadow-brand/40"
       >
         <ChartNoAxesColumnIncreasing className="size-4" />
       </span>

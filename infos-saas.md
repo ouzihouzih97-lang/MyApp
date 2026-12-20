@@ -1069,3 +1069,39 @@ Les données de démonstration doivent être clairement identifiées. Les statis
 La priorité est de construire un produit simple à utiliser, fiable, sécurisé, utile et adapté aux réalités des commerçants sénégalais.
 
 **Construis MyApp progressivement, respecte le code existant, explique ton travail et attends la validation du propriétaire aux étapes importantes.**
+
+
+## IDENTITÉ VISUELLE ET SYSTÈME DE COULEURS DE MYAPP
+
+### Direction artistique
+
+MyApp adopte une identité visuelle professionnelle, moderne, minimaliste et élégante.
+
+La palette repose sur quatre couleurs principales :
+
+- Bleu profond : #17365D — identité principale, navigation et éléments structurants.
+- Vert émeraude : #0D966B — actions principales, croissance et indicateurs positifs.
+- Blanc cassé : #F6F8FA — arrière-plans et confort visuel.
+- Ambre : #F2B84B — accents, mises en évidence et avertissements.
+
+Couleurs complémentaires :
+- Texte principal : #172033.
+- Texte secondaire : #64748B.
+- Bordures : #E2E8F0.
+- Succès : #16A34A.
+- Avertissement : #D97706.
+- Erreur : #DC2626.
+- Information : #2563EB.
+
+### Règles d'application
+
+1. Respecter cette palette sur l'ensemble de MyApp.
+2. Centraliser les couleurs dans les variables CSS et les tokens de design existants.
+3. Privilégier les composants Shadcn UI déjà installés.
+4. Conserver une cohérence visuelle entre la landing page, le tableau de bord et tous les modules.
+5. Ne pas attribuer arbitrairement une nouvelle couleur à chaque fonctionnalité.
+6. Utiliser les couleurs sémantiques uniquement pour leur fonction.
+7. Garantir une bonne lisibilité et un contraste accessible.
+8. Prévoir la compatibilité avec un éventuel thème sombre.
+
+Toute modification importante de l'identité visuelle doit être validée par le propriétaire du projet.

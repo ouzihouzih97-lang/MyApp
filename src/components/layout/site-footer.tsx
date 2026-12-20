@@ -65,7 +65,7 @@ export function SiteFooter() {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-              <p className="mt-3 text-xs text-muted-foreground/80">
+              <p className="mt-3 text-xs text-muted-foreground">
                 {legal.note}
               </p>
             </div>

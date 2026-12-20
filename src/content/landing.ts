@@ -7,7 +7,7 @@ export const transparencyContent = {
     name: "L'équipe MyApp",
     role: "Engagement de transparence",
     initials: "MA",
-    tone: "indigo",
+    tone: "brand",
   },
   disclaimer:
     "Les premiers témoignages seront publiés après le pilote avec des commerçants volontaires.",

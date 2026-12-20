@@ -9,6 +9,7 @@ export const siteNavigation = {
     { label: "Tarifs", href: "/#tarifs" },
     { label: "Témoignages", href: "/#temoignages" },
     { label: "FAQ", href: "/#faq" },
+    { label: "À propos", href: "/a-propos" },
   ],
   cta: {
     label: "Commencer gratuitement",

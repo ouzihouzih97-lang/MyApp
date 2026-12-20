@@ -31,9 +31,9 @@ export function Hero() {
         className="pointer-events-none absolute inset-0 -z-10"
       >
         <div className="absolute inset-0 bg-[linear-gradient(to_right,var(--border)_1px,transparent_1px),linear-gradient(to_bottom,var(--border)_1px,transparent_1px)] bg-[size:56px_56px] opacity-50 [mask-image:radial-gradient(ellipse_75%_65%_at_50%_0%,black,transparent)]" />
-        <div className="absolute -top-56 left-1/2 h-[520px] w-[900px] -translate-x-1/2 rounded-full bg-indigo-500/15 blur-3xl dark:bg-indigo-500/20" />
-        <div className="absolute top-1/3 -right-32 size-96 rounded-full bg-violet-500/10 blur-3xl" />
-        <div className="absolute -bottom-40 -left-24 size-80 rounded-full bg-sky-400/10 blur-3xl" />
+        <div className="absolute -top-56 left-1/2 h-[520px] w-[900px] -translate-x-1/2 rounded-full bg-brand/10 blur-3xl dark:bg-brand/30" />
+        <div className="absolute top-1/3 -right-32 size-96 rounded-full bg-growth/10 blur-3xl dark:bg-growth/15" />
+        <div className="absolute -bottom-40 -left-24 size-80 rounded-full bg-highlight/15 blur-3xl dark:bg-highlight/10" />
       </div>
 
       <div className="hero-rise mx-auto flex w-full max-w-4xl flex-col items-center px-6 py-20 text-center sm:py-24 lg:py-28">
@@ -42,7 +42,7 @@ export function Hero() {
           className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl sm:leading-[1.08] lg:text-[3.4rem] lg:leading-[1.05] xl:text-6xl xl:leading-[1.05]"
         >
           {title.lead}{" "}
-          <span className="bg-linear-to-r from-indigo-600 via-violet-600 to-sky-500 bg-clip-text text-transparent dark:from-indigo-400 dark:via-violet-400 dark:to-sky-300">
+          <span className="text-brand-ink">
             {title.highlight}
           </span>
         </h1>
@@ -59,7 +59,7 @@ export function Hero() {
             >
               <span
                 aria-hidden="true"
-                className="flex size-5 shrink-0 items-center justify-center rounded-full bg-emerald-500/10 text-emerald-600 dark:bg-emerald-500/15 dark:text-emerald-400"
+                className="flex size-5 shrink-0 items-center justify-center rounded-full bg-growth/10 text-growth dark:bg-growth/15"
               >
                 <Check className="size-3.5" strokeWidth={2.5} />
               </span>
@@ -72,7 +72,7 @@ export function Hero() {
           size="lg"
           nativeButton={false}
           render={<a href={cta.href} />}
-          className="mt-9 h-12 gap-2 rounded-full px-7 text-sm font-semibold shadow-lg shadow-indigo-600/20 dark:shadow-indigo-950/40"
+          className="mt-9 h-12 gap-2 rounded-full px-7 text-sm font-semibold shadow-lg shadow-primary/25 dark:shadow-primary/30"
         >
           {cta.label}
           <ArrowRight className="size-4" aria-hidden="true" />
@@ -86,7 +86,7 @@ export function Hero() {
               return (
                 <span
                   key={label}
-                  className="flex size-10 items-center justify-center rounded-full border-2 border-background bg-indigo-500/10 text-indigo-600 shadow-sm dark:bg-indigo-500/15 dark:text-indigo-400"
+                  className="flex size-10 items-center justify-center rounded-full border-2 border-background bg-brand/10 text-brand-ink shadow-sm dark:bg-brand-ink/15"
                 >
                   <ProofIcon className="size-4" />
                 </span>

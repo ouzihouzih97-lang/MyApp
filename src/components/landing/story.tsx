@@ -19,7 +19,7 @@ export function Story() {
             className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.5rem] lg:leading-[1.12]"
           >
             {title.lead}{" "}
-            <span className="bg-linear-to-r from-indigo-600 via-violet-600 to-sky-500 bg-clip-text text-transparent dark:from-indigo-400 dark:via-violet-400 dark:to-sky-300">
+            <span className="text-brand-ink">
               {title.highlight}
             </span>
           </h2>
@@ -33,13 +33,13 @@ export function Story() {
               className="pointer-events-none absolute inset-0"
             >
               <div className="absolute inset-0 bg-[linear-gradient(to_right,var(--border)_1px,transparent_1px),linear-gradient(to_bottom,var(--border)_1px,transparent_1px)] bg-[size:36px_36px] opacity-40 [mask-image:radial-gradient(ellipse_at_center,black,transparent_78%)]" />
-              <div className="absolute -right-10 -bottom-10 size-48 rounded-full bg-violet-500/10 blur-2xl" />
-              <div className="absolute -top-10 -left-10 size-48 rounded-full bg-indigo-500/10 blur-2xl" />
+              <div className="absolute -right-10 -bottom-10 size-48 rounded-full bg-growth/10 blur-2xl" />
+              <div className="absolute -top-10 -left-10 size-48 rounded-full bg-brand/10 blur-2xl dark:bg-brand-ink/10" />
             </div>
 
             <div className="relative flex h-full flex-1 items-center justify-center p-6">
               <Avatar className="size-28 shadow-lg ring-4 ring-background/70 sm:size-32">
-                <AvatarFallback className="bg-linear-to-br from-indigo-500 to-violet-600 text-3xl font-semibold text-white sm:text-4xl">
+                <AvatarFallback className="bg-brand text-3xl font-semibold text-brand-foreground sm:text-4xl">
                   {founder.initials}
                 </AvatarFallback>
               </Avatar>

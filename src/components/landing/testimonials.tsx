@@ -21,13 +21,7 @@ import {
 import { cn } from "@/lib/utils";
 
 const avatarTones = {
-  indigo:
-    "bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300",
-  violet:
-    "bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-300",
-  sky: "bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-300",
-  emerald:
-    "bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300",
+  brand: "bg-brand/10 text-brand-ink dark:bg-brand-ink/15",
 } as const;
 
 const topicIcons = {
@@ -54,14 +48,14 @@ export function TransparencyCommitment() {
             aria-hidden="true"
             className="pointer-events-none absolute inset-0"
           >
-            <div className="absolute -top-16 -right-10 size-48 rounded-full bg-indigo-500/10 blur-3xl" />
-            <div className="absolute -bottom-16 -left-10 size-48 rounded-full bg-violet-500/10 blur-3xl" />
+            <div className="absolute -top-16 -right-10 size-48 rounded-full bg-brand/10 blur-3xl dark:bg-brand-ink/10" />
+            <div className="absolute -bottom-16 -left-10 size-48 rounded-full bg-growth/10 blur-3xl" />
           </div>
 
           <div className="relative">
             <span
               aria-hidden="true"
-              className="mx-auto flex size-10 items-center justify-center rounded-full bg-indigo-500/10 text-indigo-600 dark:bg-indigo-500/15 dark:text-indigo-400"
+              className="mx-auto flex size-10 items-center justify-center rounded-full bg-brand/10 text-brand-ink dark:bg-brand-ink/15"
             >
               <Quote className="size-5 fill-current" />
             </span>
@@ -116,7 +110,7 @@ export function TestimonialTopics() {
             className="h-7 gap-1.5 rounded-full border-border/80 bg-background px-3 text-xs font-semibold text-muted-foreground"
           >
             <Heart
-              className="text-indigo-600 dark:text-indigo-400"
+              className="text-brand-ink"
               aria-hidden="true"
             />
             {badge}
@@ -127,7 +121,7 @@ export function TestimonialTopics() {
             className="mt-4 text-3xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.5rem] lg:leading-[1.12]"
           >
             {title.lead}{" "}
-            <span className="bg-linear-to-r from-indigo-600 via-violet-600 to-sky-500 bg-clip-text text-transparent dark:from-indigo-400 dark:via-violet-400 dark:to-sky-300">
+            <span className="text-brand-ink">
               {title.highlight}
             </span>
           </h2>
@@ -148,7 +142,7 @@ export function TestimonialTopics() {
               >
                 <div className="flex items-center justify-between gap-3">
                   <Quote
-                    className="size-5 text-indigo-500/70 dark:text-indigo-400/80"
+                    className="size-5 text-brand-ink/70"
                     aria-hidden="true"
                   />
                   <Badge
@@ -171,7 +165,7 @@ export function TestimonialTopics() {
                 <div className="flex items-center gap-3 border-t border-border/60 pt-4">
                   <span
                     aria-hidden="true"
-                    className="flex size-9 shrink-0 items-center justify-center rounded-full bg-indigo-500/10 text-indigo-600 dark:bg-indigo-500/15 dark:text-indigo-400"
+                    className="flex size-9 shrink-0 items-center justify-center rounded-full bg-brand/10 text-brand-ink dark:bg-brand-ink/15"
                   >
                     <TopicIcon className="size-4" />
                   </span>
@@ -193,7 +187,7 @@ export function TestimonialTopics() {
             size="lg"
             nativeButton={false}
             render={<a href={cta.href} />}
-            className="h-12 gap-2 rounded-full px-7 text-sm font-semibold shadow-lg shadow-indigo-600/20 dark:shadow-indigo-950/40"
+            className="h-12 gap-2 rounded-full px-7 text-sm font-semibold shadow-lg shadow-primary/25 dark:shadow-primary/30"
           >
             {cta.label}
             <ArrowRight className="size-4" aria-hidden="true" />

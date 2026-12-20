@@ -20,7 +20,7 @@ export function Demo() {
             className="h-7 gap-1.5 rounded-full border-border/80 bg-background px-3 text-xs font-semibold text-muted-foreground"
           >
             <CirclePlay
-              className="text-indigo-600 dark:text-indigo-400"
+              className="text-brand-ink"
               aria-hidden="true"
             />
             {badge}
@@ -31,7 +31,7 @@ export function Demo() {
             className="mt-4 text-3xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.5rem] lg:leading-[1.12]"
           >
             {title.lead}{" "}
-            <span className="bg-linear-to-r from-indigo-600 via-violet-600 to-sky-500 bg-clip-text text-transparent dark:from-indigo-400 dark:via-violet-400 dark:to-sky-300">
+            <span className="text-brand-ink">
               {title.highlight}
             </span>
           </h2>
@@ -48,14 +48,14 @@ export function Demo() {
             className="pointer-events-none absolute inset-0"
           >
             <div className="absolute inset-0 bg-[linear-gradient(to_right,var(--border)_1px,transparent_1px),linear-gradient(to_bottom,var(--border)_1px,transparent_1px)] bg-[size:44px_44px] opacity-40 [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
-            <div className="absolute top-1/2 left-1/2 size-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-indigo-500/10 blur-3xl dark:bg-indigo-500/15" />
+            <div className="absolute top-1/2 left-1/2 size-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand/10 blur-3xl dark:bg-brand-ink/10" />
           </div>
 
           <div className="relative flex h-full flex-1 flex-col items-center justify-center gap-3 px-4 text-center sm:gap-4">
             {/* Emplacement réservé : aucune vidéo fictive n'est affichée. */}
             <span
               aria-hidden="true"
-              className="flex size-14 items-center justify-center rounded-full bg-background text-foreground shadow-md ring-1 ring-foreground/10 sm:size-20"
+              className="flex size-14 items-center justify-center rounded-full bg-background text-brand-ink shadow-md ring-1 ring-foreground/10 sm:size-20"
             >
               <Clapperboard className="size-6 sm:size-8" />
             </span>

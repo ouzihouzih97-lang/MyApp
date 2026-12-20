@@ -40,7 +40,7 @@ export function Pricing() {
             className="h-7 gap-1.5 rounded-full border-border/80 bg-background px-3 text-xs font-semibold text-muted-foreground"
           >
             <BadgePercent
-              className="text-indigo-600 dark:text-indigo-400"
+              className="text-brand-ink"
               aria-hidden="true"
             />
             {badge}
@@ -51,7 +51,7 @@ export function Pricing() {
             className="mt-4 text-3xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.5rem] lg:leading-[1.12]"
           >
             {title.lead}{" "}
-            <span className="bg-linear-to-r from-indigo-600 via-violet-600 to-sky-500 bg-clip-text text-transparent dark:from-indigo-400 dark:via-violet-400 dark:to-sky-300">
+            <span className="text-brand-ink">
               {title.highlight}
             </span>
           </h2>
@@ -68,7 +68,7 @@ export function Pricing() {
               className={cn(
                 "relative h-full gap-0 rounded-3xl py-0 shadow-sm",
                 plan.highlighted
-                  ? "bg-indigo-50/50 shadow-lg shadow-indigo-600/10 ring-2 ring-indigo-500/70 dark:bg-indigo-500/[0.08] dark:shadow-indigo-950/30 dark:ring-indigo-400/60"
+                  ? "bg-highlight/[0.08] shadow-lg shadow-highlight/20 ring-2 ring-highlight dark:bg-highlight/[0.06] dark:shadow-highlight/10 dark:ring-highlight/80"
                   : "bg-card ring-1 ring-foreground/10",
               )}
             >
@@ -82,7 +82,7 @@ export function Pricing() {
                     {plan.name}
                   </CardTitle>
                   {plan.badge ? (
-                    <Badge className="h-6 rounded-full bg-indigo-600 px-2.5 text-xs font-semibold text-white dark:bg-indigo-500">
+                    <Badge className="h-6 rounded-full bg-highlight px-2.5 text-xs font-semibold text-highlight-foreground">
                       {plan.badge}
                     </Badge>
                   ) : null}
@@ -110,7 +110,7 @@ export function Pricing() {
                     >
                       <span
                         aria-hidden="true"
-                        className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-emerald-500/10 text-emerald-600 dark:bg-emerald-500/15 dark:text-emerald-400"
+                        className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-growth/10 text-growth dark:bg-growth/15"
                       >
                         <Check className="size-3" strokeWidth={2.5} />
                       </span>
@@ -129,7 +129,7 @@ export function Pricing() {
                   className={cn(
                     "h-11 w-full rounded-full text-sm font-semibold",
                     plan.highlighted &&
-                      "gap-2 shadow-lg shadow-indigo-600/20 dark:shadow-indigo-950/40",
+                      "gap-2 shadow-lg shadow-primary/25 dark:shadow-primary/30",
                   )}
                 >
                   {plan.cta.label}
@@ -144,7 +144,7 @@ export function Pricing() {
           <p className="flex items-center gap-2 text-sm font-semibold text-foreground sm:text-base">
             <span
               aria-hidden="true"
-              className="flex size-6 shrink-0 items-center justify-center rounded-full bg-indigo-500/10 text-indigo-600 dark:bg-indigo-500/15 dark:text-indigo-400"
+              className="flex size-6 shrink-0 items-center justify-center rounded-full bg-brand/10 text-brand-ink dark:bg-brand-ink/15"
             >
               <CalendarDays className="size-4" />
             </span>
@@ -152,7 +152,7 @@ export function Pricing() {
           </p>
           <p className="flex items-center gap-2 text-sm text-muted-foreground">
             <ShieldCheck
-              className="size-4 shrink-0 text-emerald-600 dark:text-emerald-400"
+              className="size-4 shrink-0 text-growth"
               aria-hidden="true"
             />
             {reassurance}

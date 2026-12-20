@@ -12,16 +12,17 @@ import { cn } from "@/lib/utils";
 
 const tones = {
   without: {
-    card: "border-rose-200/70 bg-rose-50/60 dark:border-rose-500/20 dark:bg-rose-500/[0.06]",
+    card: "border-warning/30 bg-highlight/[0.08] dark:border-warning/30 dark:bg-warning/[0.08]",
     badge:
-      "border-rose-200 bg-rose-100/70 text-rose-700 dark:border-rose-500/30 dark:bg-rose-500/15 dark:text-rose-300",
-    marker: "bg-rose-500/15 text-rose-600 dark:text-rose-400",
+      "border-warning/40 bg-highlight/20 text-warning-ink dark:border-warning/40 dark:bg-warning/15 dark:text-warning-ink",
+    marker:
+      "bg-warning/15 text-warning-ink dark:bg-warning/20 dark:text-warning-ink",
   },
   with: {
-    card: "border-emerald-200/70 bg-emerald-50/60 dark:border-emerald-500/20 dark:bg-emerald-500/[0.06]",
+    card: "border-growth/30 bg-growth/[0.07] dark:border-growth/30 dark:bg-growth/[0.1]",
     badge:
-      "border-emerald-200 bg-emerald-100/70 text-emerald-700 dark:border-emerald-500/30 dark:bg-emerald-500/15 dark:text-emerald-300",
-    marker: "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400",
+      "border-growth/40 bg-growth/15 text-success-ink dark:border-growth/40 dark:bg-growth/20 dark:text-success-ink",
+    marker: "bg-growth/15 text-growth dark:bg-growth/20 dark:text-success-ink",
   },
 } as const;
 
@@ -105,7 +106,7 @@ export function Problem() {
             className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-[2.5rem] lg:leading-[1.12]"
           >
             {title.lead}{" "}
-            <span className="bg-linear-to-r from-indigo-600 via-violet-600 to-sky-500 bg-clip-text text-transparent dark:from-indigo-400 dark:via-violet-400 dark:to-sky-300">
+            <span className="text-brand-ink">
               {title.highlight}
             </span>
           </h2>
