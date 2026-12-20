@@ -1,9 +1,21 @@
-import { ArrowRight, Check } from "lucide-react";
+import {
+  ArrowRight,
+  Check,
+  Package,
+  ShoppingCart,
+  Users,
+  Wallet,
+} from "lucide-react";
 
-import { Avatar, AvatarFallback, AvatarGroup } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { heroContent } from "@/content/landing";
-import { cn } from "@/lib/utils";
+
+const proofIcons = {
+  Ventes: ShoppingCart,
+  Stocks: Package,
+  Dépenses: Wallet,
+  Clients: Users,
+} as const;
 
 export function Hero() {
   const { title, description, benefits, cta, proof } = heroContent;
@@ -67,17 +79,20 @@ export function Hero() {
         </Button>
 
         <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
-          <AvatarGroup aria-hidden="true">
-            {proof.avatars.map((avatar) => (
-              <Avatar key={avatar.initials} className="size-10">
-                <AvatarFallback
-                  className={cn("text-xs font-semibold", avatar.className)}
+          <div className="flex items-center -space-x-2" aria-hidden="true">
+            {proof.labels.map((label) => {
+              const ProofIcon = proofIcons[label];
+
+              return (
+                <span
+                  key={label}
+                  className="flex size-10 items-center justify-center rounded-full border-2 border-background bg-indigo-500/10 text-indigo-600 shadow-sm dark:bg-indigo-500/15 dark:text-indigo-400"
                 >
-                  {avatar.initials}
-                </AvatarFallback>
-              </Avatar>
-            ))}
-          </AvatarGroup>
+                  <ProofIcon className="size-4" />
+                </span>
+              );
+            })}
+          </div>
 
           <p className="max-w-sm text-sm text-pretty text-muted-foreground sm:max-w-xs sm:text-left">
             {proof.message}

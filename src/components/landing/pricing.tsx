@@ -1,8 +1,8 @@
 import {
   ArrowRight,
   BadgePercent,
+  CalendarDays,
   Check,
-  Infinity as InfinityIcon,
   ShieldCheck,
 } from "lucide-react";
 
@@ -94,14 +94,8 @@ export function Pricing() {
 
               <CardContent className="flex flex-1 flex-col px-6 pt-5 sm:px-8">
                 <div>
-                  <p className="text-sm text-muted-foreground">
-                    <span className="sr-only">Prix avant promotion : </span>
-                    <span className="line-through">
-                      {formatPrice(plan.priceBefore)}
-                    </span>
-                  </p>
-                  <p className="mt-1 text-3xl font-semibold tracking-tight sm:text-4xl">
-                    {formatPrice(plan.priceAfter)}
+                  <p className="text-3xl font-semibold tracking-tight sm:text-4xl">
+                    {formatPrice(plan.price)}
                   </p>
                   <p className="mt-1 text-xs font-medium text-muted-foreground">
                     {plan.priceNote}
@@ -152,7 +146,7 @@ export function Pricing() {
               aria-hidden="true"
               className="flex size-6 shrink-0 items-center justify-center rounded-full bg-indigo-500/10 text-indigo-600 dark:bg-indigo-500/15 dark:text-indigo-400"
             >
-              <InfinityIcon className="size-4" />
+              <CalendarDays className="size-4" />
             </span>
             {note}
           </p>

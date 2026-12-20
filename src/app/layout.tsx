@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MyApp — Pilotez votre activité avec clarté",
+  title: "MyApp — Assistant de gestion commerciale pour les commerçants sénégalais",
   description:
-    "MyApp réunit vos projets, vos équipes et vos indicateurs au même endroit. Prenez les bonnes décisions plus vite, sans jongler entre dix outils.",
+    "MyApp réunit vos ventes, vos stocks, vos dépenses et vos clients dans une application simple, pensée pour les commerçants sénégalais. Découvrez les six modules de gestion commerciale.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

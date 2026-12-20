@@ -1,12 +1,22 @@
-import { ArrowRight, Heart, Quote } from "lucide-react";
+import {
+  ArrowRight,
+  HandCoins,
+  Heart,
+  Package,
+  Quote,
+  ShoppingCart,
+  Sparkles,
+  Truck,
+  Wallet,
+} from "lucide-react";
 
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import {
-  featuredTestimonialContent,
-  wallOfLoveContent,
+  testimonialTopicsContent,
+  transparencyContent,
 } from "@/content/landing";
 import { cn } from "@/lib/utils";
 
@@ -20,13 +30,22 @@ const avatarTones = {
     "bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300",
 } as const;
 
-export function FeaturedTestimonial() {
-  const { quote, author, disclaimer } = featuredTestimonialContent;
+const topicIcons = {
+  sales: ShoppingCart,
+  stock: Package,
+  expenses: Wallet,
+  debts: HandCoins,
+  suppliers: Truck,
+  assistant: Sparkles,
+} as const;
+
+export function TransparencyCommitment() {
+  const { quote, author, disclaimer } = transparencyContent;
 
   return (
     <section
       id="temoignage"
-      aria-label="Témoignage client"
+      aria-label="Engagement de transparence"
       className="relative pb-20 sm:pb-24 lg:pb-28"
     >
       <div className="mx-auto w-full max-w-4xl px-6 lg:px-8">
@@ -80,9 +99,9 @@ export function FeaturedTestimonial() {
   );
 }
 
-export function WallOfLove() {
-  const { badge, title, description, testimonials, disclaimer, cta } =
-    wallOfLoveContent;
+export function TestimonialTopics() {
+  const { badge, title, description, topics, disclaimer, cta } =
+    testimonialTopicsContent;
 
   return (
     <section
@@ -119,42 +138,50 @@ export function WallOfLove() {
         </div>
 
         <div className="mt-12 columns-1 gap-5 sm:mt-14 sm:columns-2 lg:columns-3 lg:gap-6">
-          {testimonials.map((testimonial) => (
-            <Card
-              key={testimonial.name}
-              className="mb-5 gap-4 break-inside-avoid rounded-2xl px-5 py-5 shadow-sm sm:mb-6 sm:gap-5 sm:px-6 sm:py-6"
-            >
-              <Quote
-                className="size-5 text-indigo-500/70 dark:text-indigo-400/80"
-                aria-hidden="true"
-              />
+          {topics.map((topic) => {
+            const TopicIcon = topicIcons[topic.icon];
 
-              <blockquote className="text-sm leading-relaxed text-pretty text-foreground/90 sm:text-[0.9375rem]">
-                {testimonial.quote}
-              </blockquote>
-
-              <div className="flex items-center gap-3 border-t border-border/60 pt-4">
-                <Avatar className="size-10">
-                  <AvatarFallback
-                    className={cn(
-                      "text-xs font-semibold",
-                      avatarTones[testimonial.tone],
-                    )}
+            return (
+              <Card
+                key={topic.title}
+                className="mb-5 gap-4 break-inside-avoid rounded-2xl px-5 py-5 shadow-sm sm:mb-6 sm:gap-5 sm:px-6 sm:py-6"
+              >
+                <div className="flex items-center justify-between gap-3">
+                  <Quote
+                    className="size-5 text-indigo-500/70 dark:text-indigo-400/80"
+                    aria-hidden="true"
+                  />
+                  <Badge
+                    variant="outline"
+                    className="h-6 rounded-full border-border/80 bg-background px-2.5 text-[0.6875rem] font-medium text-muted-foreground"
                   >
-                    {testimonial.initials}
-                  </AvatarFallback>
-                </Avatar>
-                <div className="min-w-0">
-                  <p className="truncate text-sm font-semibold text-foreground">
-                    {testimonial.name}
+                    Témoignage à venir
+                  </Badge>
+                </div>
+
+                <div>
+                  <p className="text-sm font-semibold text-foreground">
+                    {topic.title}
                   </p>
-                  <p className="text-xs leading-snug text-muted-foreground">
-                    {testimonial.role}
+                  <p className="mt-1.5 text-sm leading-relaxed text-pretty text-muted-foreground">
+                    {topic.description}
                   </p>
                 </div>
-              </div>
-            </Card>
-          ))}
+
+                <div className="flex items-center gap-3 border-t border-border/60 pt-4">
+                  <span
+                    aria-hidden="true"
+                    className="flex size-9 shrink-0 items-center justify-center rounded-full bg-indigo-500/10 text-indigo-600 dark:bg-indigo-500/15 dark:text-indigo-400"
+                  >
+                    <TopicIcon className="size-4" />
+                  </span>
+                  <p className="text-xs leading-snug text-muted-foreground">
+                    Retour réel à publier après le pilote.
+                  </p>
+                </div>
+              </Card>
+            );
+          })}
         </div>
 
         <p className="mt-6 text-center text-xs text-muted-foreground sm:mt-8">

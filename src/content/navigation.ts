@@ -7,6 +7,7 @@ export const siteNavigation = {
     { label: "Fonctionnalités", href: "/#fonctionnalites" },
     { label: "Comment ça marche", href: "/#comment-ca-marche" },
     { label: "Tarifs", href: "/#tarifs" },
+    { label: "Témoignages", href: "/#temoignages" },
     { label: "FAQ", href: "/#faq" },
   ],
   cta: {
@@ -19,7 +20,7 @@ export const siteNavigation = {
 // À remplacer par les vrais liens avant la mise en production.
 export const siteFooter = {
   description:
-    "Vos ventes, votre stock et vos clients réunis dans une application simple, utilisable depuis votre téléphone.",
+    "Vos ventes, vos stocks, vos dépenses et vos clients réunis dans un assistant de gestion simple, utilisable depuis votre téléphone.",
   linksTitle: "Navigation",
   legal: {
     title: "Légal",

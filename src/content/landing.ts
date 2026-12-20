@@ -1,80 +1,68 @@
-// CONTENU TEMPORAIRE : témoignages fictifs utilisés comme emplacements.
-// À remplacer par de vrais avis clients (avec leur accord) avant la mise en production.
-export const featuredTestimonialContent = {
+// ENGAGEMENT DE TRANSPARENCE : aucun témoignage fictif n'est affiché.
+// Les premiers avis réels seront publiés après le pilote, avec l'accord des commerçants.
+export const transparencyContent = {
   quote:
-    "Avant, je notais mes ventes sur un cahier le soir. Aujourd'hui, je sais en un coup d'œil ce que j'ai vendu dans la journée et ce qu'il me reste en stock.",
+    "Nous publierons ici uniquement de vrais retours de commerçants. Aucun témoignage fictif ne sera affiché pour donner une fausse impression d'utilisation.",
   author: {
-    name: "Awa Diop",
-    role: "Gérante d'une boutique de cosmétiques · Dakar",
-    initials: "AD",
+    name: "L'équipe MyApp",
+    role: "Engagement de transparence",
+    initials: "MA",
     tone: "indigo",
   },
   disclaimer:
-    "Témoignage fictif temporaire — à remplacer par un avis client réel.",
+    "Les premiers témoignages seront publiés après le pilote avec des commerçants volontaires.",
 } as const;
 
-// CONTENU TEMPORAIRE : témoignages fictifs utilisés comme emplacements.
-// À remplacer par de vrais avis clients (avec leur accord) avant la mise en production.
-export const wallOfLoveContent = {
+// SUJETS À VALIDER : ces cartes ne sont pas des témoignages.
+// Elles seront remplacées par de vrais avis après le pilote.
+export const testimonialTopicsContent = {
   badge: "Témoignages",
   title: {
-    lead: "Ce que les commerçants disent de",
-    highlight: "MyApp.",
+    lead: "Des retours authentiques,",
+    highlight: "pas des faux avis.",
   },
   description:
-    "Des commerçants comme vous racontent comment MyApp simplifie leur gestion au quotidien.",
-  testimonials: [
+    "Les témoignages seront publiés après le pilote avec de vrais commerçants. Voici les sujets que nous voulons valider avec eux.",
+  topics: [
     {
-      name: "Ibrahima Fall",
-      role: "Alimentation générale · Thiès",
-      initials: "IF",
-      tone: "violet",
-      quote:
-        "Je ne perds plus le fil des crédits accordés à mes clients. Je vois tout de suite qui a payé et qui doit encore. C'est un vrai soulagement au quotidien.",
+      icon: "sales",
+      title: "Gestion des ventes",
+      description:
+        "Enregistrer une vente, encaisser un paiement et retrouver l'historique.",
     },
     {
-      name: "Fatou Sow",
-      role: "Quincaillerie · Saint-Louis",
-      initials: "FS",
-      tone: "sky",
-      quote:
-        "Je sais enfin quand un article commence à manquer. Je commande au bon moment et j'évite les ruptures comme les surplus.",
+      icon: "stock",
+      title: "Gestion des stocks",
+      description:
+        "Suivre les quantités, les seuils d'alerte et les mouvements de stock.",
     },
     {
-      name: "Mamadou Ba",
-      role: "Boutique de téléphones · Touba",
-      initials: "MB",
-      tone: "emerald",
-      quote:
-        "Enregistrer une vente prend quelques secondes, même quand il y a du monde en boutique. Le total de la journée est déjà prêt.",
+      icon: "expenses",
+      title: "Dépenses et bénéfices",
+      description:
+        "Distinguer chiffre d'affaires, encaissements, dépenses et bénéfice.",
     },
     {
-      name: "Aminata Ndiaye",
-      role: "Prêt-à-porter · Rufisque",
-      initials: "AN",
-      tone: "indigo",
-      quote:
-        "Je gère mes ventes et mes petits crédits depuis mon téléphone. J'ai arrêté de recopier des chiffres le soir.",
+      icon: "debts",
+      title: "Dettes clients",
+      description:
+        "Suivre les crédits accordés, les paiements partiels et les remboursements.",
     },
     {
-      name: "Cheikh Gueye",
-      role: "Grossiste en produits alimentaires · Kaolack",
-      initials: "CG",
-      tone: "violet",
-      quote:
-        "Pour la première fois, je vois clairement mon chiffre d'affaires et mon bénéfice. Ça m'aide à décider quels produits commander en priorité.",
+      icon: "suppliers",
+      title: "Fournisseurs",
+      description:
+        "Centraliser les achats, les réceptions et les montants restant à payer.",
     },
     {
-      name: "Sokhna Diagne",
-      role: "Boutique de cosmétiques naturels · Mbour",
-      initials: "SD",
-      tone: "emerald",
-      quote:
-        "Mes clients me demandent souvent s'il reste un produit : je vérifie en un instant, sans fouiller dans les cartons.",
+      icon: "assistant",
+      title: "Assistant intelligent",
+      description:
+        "Recevoir des analyses compréhensibles à partir des données réelles du commerce.",
     },
   ],
   disclaimer:
-    "Témoignages fictifs temporaires — contenu de démonstration à remplacer par de vrais avis clients.",
+    "Aucun témoignage fictif n'est affiché. Les avis seront publiés avec l'accord des commerçants.",
   cta: {
     label: "Commencer gratuitement",
     href: "/#inscription",
@@ -95,85 +83,92 @@ export const faqContent = {
       id: "presentation",
       question: "Qu'est-ce que MyApp ?",
       answer:
-        "MyApp est une application de gestion commerciale conçue pour les commerçants sénégalais. Elle réunit vos ventes, votre stock, vos clients et vos rapports dans un seul outil simple, utilisable depuis votre téléphone.",
+        "MyApp est une application de gestion commerciale en ligne pensée pour les commerçants sénégalais. Elle réunit les opérations essentielles de votre activité : ventes, stocks, dépenses et bénéfices, dettes clients, fournisseurs et analyses. Chaque commerce dispose de son propre espace et de ses propres données.",
     },
     {
       id: "public",
       question: "À qui s'adresse MyApp ?",
       answer:
-        "MyApp s'adapte à de nombreux commerces : boutiques, alimentations, cosmétiques, quincailleries ou encore vente de produits en gros ou au détail. Vous configurez vos produits, vos catégories et vos unités de mesure selon votre activité.",
+        "MyApp s'adresse principalement aux commerces qui vendent des produits : boutiques d'alimentation générale, magasins de vêtements et de chaussures, cosmétiques et parfumeries, quincailleries, grossistes, distributeurs, épiceries et détaillants. La liste n'est pas exhaustive et de nouvelles catégories pourront être ajoutées.",
     },
     {
       id: "competences",
       question: "Ai-je besoin de compétences techniques ?",
       answer:
-        "Non. MyApp est pensée pour être utilisée directement au comptoir ou en boutique, sur un téléphone. Enregistrer une vente, consulter votre stock ou retrouver un client se fait en quelques gestes simples, sans formation compliquée.",
+        "Non. L'interface est pensée pour être utilisée au comptoir ou en boutique, sur un téléphone. Les libellés emploient le vocabulaire courant des commerçants et les erreurs expliquent comment les corriger. Aucune formation compliquée n'est nécessaire.",
     },
     {
       id: "suivi",
       question: "Que puis-je suivre avec MyApp ?",
       answer:
-        "Vous enregistrez vos ventes et vos encaissements, votre stock se met à jour automatiquement, vous savez qui vous doit combien et vous consultez votre chiffre d'affaires et votre bénéfice dans des rapports clairs.",
+        "Vos ventes et vos encaissements, votre stock et ses mouvements, vos dépenses, votre marge et votre bénéfice estimé, les dettes de vos clients, vos fournisseurs et vos achats. MyApp distingue clairement ces notions pour éviter de confondre chiffre d'affaires, encaissements et bénéfice.",
     },
     {
       id: "prix",
       question: "Combien coûte MyApp ?",
       answer:
-        "MyApp fonctionne avec un paiement unique et un accès à vie, sans abonnement ni frais mensuels. Les formules disponibles et leurs montants en FCFA sont présentés dans la section Tarifs.",
+        "Le modèle prévu est un abonnement mensuel, avec une offre gratuite limitée et des formules payantes. Les tarifs affichés sont indicatifs et en cours de validation : ils ne constituent pas encore une offre commerciale définitive.",
     },
     {
       id: "demarrage",
       question: "Comment commencer ?",
       answer:
-        "Créez votre espace, ajoutez vos produits et vos prix, puis enregistrez votre première vente. Tout se passe depuis votre téléphone, et vous pouvez commencer à suivre votre activité dès le premier jour.",
+        "Lors de l'ouverture, vous créerez votre espace, choisirez votre secteur d'activité, ajouterez vos produits et vos prix, puis enregistrerez votre première vente. La configuration est progressive : seules les informations essentielles sont demandées au départ.",
     },
   ],
 } as const;
 
-// CONTENU TEMPORAIRE : tarifs, prix barrés et listes de fonctionnalités provisoires.
-// À remplacer par l'offre commerciale réelle (montants en FCFA) avant la mise en production.
+// TARIFS INDICATIFS : hypothèses de travail à valider avec le propriétaire
+// et à tester auprès de commerçants avant toute publication commerciale.
 export const pricingContent = {
-  badge: "Offre de lancement",
+  badge: "Tarifs indicatifs",
   title: {
-    lead: "Gagnez en liberté, sans",
-    highlight: "abonnement.",
+    lead: "Des offres simples, pensées pour",
+    highlight: "votre commerce.",
   },
   description:
-    "Un paiement unique pour utiliser MyApp à vie. Pas de frais mensuels, pas de renouvellement : vous gardez le contrôle de votre budget.",
+    "Le modèle prévu est un abonnement mensuel : une offre gratuite pour découvrir, puis des formules adaptées à la taille de votre commerce. Les montants affichés sont des tarifs indicatifs, en cours de validation.",
   plans: [
     {
-      name: "Essentiel",
+      name: "Gratuit",
       badge: null,
-      tagline: "Pour organiser votre commerce au quotidien.",
-      priceBefore: 24900,
-      priceAfter: 14900,
-      priceNote: "Paiement unique",
+      tagline: "Découverte et besoins de base.",
+      price: 0,
+      priceNote: "Par mois",
+      features: ["Découverte de MyApp", "Besoins de base", "Premiers pas"],
+      cta: {
+        label: "Commencer gratuitement",
+        href: "/#inscription",
+      },
+      highlighted: false,
+    },
+    {
+      name: "Starter",
+      badge: null,
+      tagline: "Petit commerce et fonctions essentielles.",
+      price: 2000,
+      priceNote: "Par mois",
       features: [
-        "Enregistrement des ventes en quelques secondes",
-        "Suivi du stock à jour automatiquement",
-        "Gestion des crédits accordés à vos clients",
-        "Tableau de bord clair de votre activité",
+        "Petit commerce",
+        "Fonctions essentielles",
+        "Gestion du quotidien",
       ],
       cta: {
-        label: "Choisir Essentiel",
+        label: "Choisir Starter",
         href: "/#inscription",
       },
       highlighted: false,
     },
     {
       name: "Pro",
-      badge: "Le plus avantageux",
-      tagline: "Pour piloter votre commerce avec des outils complets.",
-      priceBefore: 39900,
-      priceAfter: 24900,
-      priceNote: "Paiement unique",
+      badge: "Le plus complet",
+      tagline: "Gestion plus complète et rapports.",
+      price: 5000,
+      priceNote: "Par mois",
       features: [
-        "Tout ce que contient l'offre Essentiel",
-        "Chiffre d'affaires et bénéfice détaillés",
-        "Alertes lorsque votre stock devient bas",
-        "Catégories et unités de mesure personnalisables",
-        "Sauvegarde sécurisée de vos données",
-        "Mises à jour incluses à vie",
+        "Gestion plus complète",
+        "Rapports et suivi",
+        "Pour les commerces qui se développent",
       ],
       cta: {
         label: "Choisir Pro",
@@ -181,27 +176,45 @@ export const pricingContent = {
       },
       highlighted: true,
     },
+    {
+      name: "Business",
+      badge: null,
+      tagline: "Besoins avancés et équipe.",
+      price: 10000,
+      priceNote: "Par mois",
+      features: [
+        "Besoins avancés",
+        "Travail en équipe",
+        "Accompagnement renforcé",
+      ],
+      cta: {
+        label: "Choisir Business",
+        href: "/#inscription",
+      },
+      highlighted: false,
+    },
   ],
-  note: "Accès à vie — sans abonnement",
-  reassurance: "Un paiement unique, pas de frais cachés",
+  note: "Abonnement mensuel — tarifs indicatifs en cours de validation",
+  reassurance:
+    "Aucune souscription n'est encore ouverte ; les conditions définitives seront publiées avant le lancement.",
 } as const;
 
-// CONTENU TEMPORAIRE : histoire fictive utilisée comme emplacement.
-// À remplacer par l'histoire réelle du fondateur avant la mise en production.
+// STORYTELLING DE MARQUE : aucun fondateur fictif n'est présenté.
+// Cette histoire décrit la raison d'être du produit, pas une biographie inventée.
 export const storyContent = {
   title: {
-    lead: "L'histoire derrière",
-    highlight: "MyApp.",
+    lead: "Pourquoi",
+    highlight: "MyApp existe.",
   },
   founder: {
-    name: "Moussa Ndiaye",
-    role: "Fondateur de MyApp",
-    initials: "MN",
+    name: "L'équipe MyApp",
+    role: "Vision produit",
+    initials: "MA",
   },
   paragraphs: [
-    "J'ai grandi entre les cartons de marchandises et les cahiers de comptes de la boutique familiale, à Dakar. Pendant des années, j'ai vu mes parents gérer leurs ventes avec un cahier, une calculatrice et beaucoup de mémoire.",
-    "Les erreurs étaient inévitables : un crédit oublié, une rupture de stock remarquée trop tard, des soirées entières passées à recopier les ventes de la journée. Quand j'ai voulu les aider avec un tableur, l'outil était trop compliqué à utiliser sur un téléphone, au moment de servir un client.",
-    "J'ai donc construit MyApp : une application simple, pensée pour les commerçants sénégalais, qui enregistre chaque vente en quelques secondes, met le stock à jour et montre clairement où en est le commerce. C'est ce même outil que je mets aujourd'hui entre les mains des commerçants.",
+    "MyApp part d'un constat simple : la gestion d'un commerce repose souvent sur des cahiers, des calculatrices et plusieurs outils séparés. Les informations se perdent, les erreurs s'accumulent et il devient difficile de savoir où en est réellement le commerce.",
+    "Nous avons donc conçu un assistant de gestion commerciale qui rassemble les opérations essentielles : ventes, stocks, dépenses, dettes clients et fournisseurs. L'objectif n'est pas d'ajouter de la complexité, mais de rendre chaque information utile accessible en quelques gestes, depuis un téléphone.",
+    "MyApp est pensé pour s'adapter à plusieurs métiers et pour évoluer avec les besoins des commerçants. Le produit est construit progressivement et testé avec de vrais commerces avant d'être considéré comme terminé.",
   ],
 } as const;
 
@@ -209,13 +222,14 @@ export const demoContent = {
   badge: "Démo vidéo",
   title: {
     lead: "Découvrez MyApp en",
-    highlight: "3 minutes.",
+    highlight: "vidéo.",
   },
   description:
-    "Une visite guidée simple pour voir comment enregistrer une vente, suivre votre stock et piloter votre commerce.",
+    "Une visite guidée pour voir comment enregistrer une vente, suivre votre stock et consulter vos rapports.",
   placeholder: {
     title: "Vidéo de démonstration en préparation",
-    description: "Elle sera disponible ici très bientôt.",
+    description:
+      "Une vraie démonstration de MyApp sera publiée ici dès qu'elle sera disponible. Aucune vidéo fictive n'est affichée.",
   },
 } as const;
 
@@ -225,22 +239,22 @@ export const solutionContent = {
     highlight: "simplicité.",
   },
   description:
-    "Trois étapes suffisent pour passer d'une gestion sur cahier à un commerce bien organisé avec MyApp.",
+    "Trois étapes suffisent pour passer d'une gestion dispersée à un commerce organisé avec MyApp.",
   steps: [
     {
-      title: "Créez votre espace",
+      title: "Configurez votre commerce",
       description:
-        "Choisissez votre type de commerce, puis ajoutez vos produits, vos prix et vos unités de mesure en quelques minutes.",
+        "Choisissez votre secteur d'activité, puis ajoutez vos produits, vos catégories, vos prix et vos unités de mesure.",
     },
     {
-      title: "Vendez et encaissez",
+      title: "Enregistrez vos opérations",
       description:
-        "Enregistrez chaque vente en quelques secondes. Le stock et les totaux de la journée se mettent à jour automatiquement.",
+        "Vendez, encaissez, suivez vos dépenses et vos crédits clients. Le stock se met à jour automatiquement.",
     },
     {
-      title: "Gardez le contrôle",
+      title: "Pilotez votre activité",
       description:
-        "Suivez votre stock, vos crédits clients et votre chiffre d'affaires dans des rapports clairs, depuis votre téléphone.",
+        "Consultez vos rapports, repérez les produits à réapprovisionner et prenez vos décisions depuis votre téléphone.",
     },
   ],
   cta: {
@@ -256,71 +270,49 @@ export const problemContent = {
     highlight: "un casse-tête.",
   },
   description:
-    "Entre les ventes à noter, le stock à surveiller et les clients à suivre, la gestion prend vite toute votre énergie.",
+    "Entre les ventes à noter, le stock à surveiller, les dépenses à comprendre et les clients à suivre, la gestion prend vite toute votre énergie.",
   without: {
     label: "Sans MyApp",
     title: "Ce qui vous complique la vie",
     items: [
-      "Vous calculez vos ventes de tête ou sur un cahier, avec des erreurs et des oublis.",
-      "Vous ne savez pas toujours ce qu'il vous reste en stock.",
+      "Vous notez vos ventes dans un cahier, sur des feuilles ou dans plusieurs fichiers séparés.",
+      "Vous ne savez pas toujours ce qu'il vous reste réellement en stock.",
+      "Il est difficile de distinguer clairement chiffre d'affaires, encaissements et bénéfice.",
       "Vous perdez le fil des crédits accordés à vos clients.",
-      "Vous ne savez pas vraiment si votre commerce gagne de l'argent ce mois-ci.",
-      "Vous ressaisissez vos ventes le soir, sur un cahier ou un tableur.",
+      "Vous manquez d'un historique clair pour décider quels produits commander.",
     ],
   },
   with: {
     label: "Avec MyApp",
     title: "Ce que vous y gagnez",
     items: [
-      "Chaque vente est enregistrée en quelques secondes, avec un total calculé automatiquement.",
-      "Votre stock se met à jour à chaque vente : vous voyez ce qu'il reste d'un coup d'œil.",
-      "Vous savez à tout moment qui vous doit combien et ce qui a déjà été réglé.",
-      "Vous suivez votre chiffre d'affaires et votre bénéfice dans des rapports clairs.",
-      "Votre activité est à jour en continu, sans ressaisie ni double travail.",
+      "Chaque vente est enregistrée en quelques secondes, avec le total calculé automatiquement.",
+      "Votre stock se met à jour à chaque vente et vous alerte quand un produit devient bas.",
+      "Vous distinguez clairement vos ventes, vos encaissements, vos dépenses et votre bénéfice.",
+      "Vous savez à tout moment qui vous doit combien et quels paiements ont été reçus.",
+      "Vous retrouvez vos fournisseurs, vos achats et vos historiques dans un seul espace.",
     ],
   },
 } as const;
 
 export const heroContent = {
   title: {
-    lead: "Gérez votre commerce avec",
-    highlight: "simplicité.",
+    lead: "Gérez votre commerce",
+    highlight: "simplement.",
   },
   description:
-    "MyApp réunit vos ventes, votre stock et vos clients dans une seule application simple, pensée pour les commerçants sénégalais.",
+    "MyApp est l'assistant de gestion commerciale des commerçants sénégalais : ventes, stocks, dépenses et clients réunis dans une seule application simple, utilisable depuis votre téléphone.",
   benefits: [
-    "Encaissez vos ventes rapidement",
+    "Enregistrez vos ventes en quelques secondes",
     "Suivez votre stock en temps réel",
-    "Sachez où en est votre commerce",
+    "Gardez une vue claire sur vos dépenses et vos clients",
   ],
   cta: {
     label: "Commencer gratuitement",
     href: "/#inscription",
   },
   proof: {
-    message:
-      "Rejoignez les commerçants qui simplifient leur gestion avec MyApp.",
-    avatars: [
-      {
-        initials: "AD",
-        className:
-          "bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300",
-      },
-      {
-        initials: "FS",
-        className:
-          "bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-300",
-      },
-      {
-        initials: "MB",
-        className:
-          "bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-300",
-      },
-      {
-        initials: "ND",
-        className:
-          "bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300",
-      },
-    ],
+    message: "Ventes, stocks, dépenses et clients réunis dans un seul outil.",
+    labels: ["Ventes", "Stocks", "Dépenses", "Clients"],
   },
 } as const;

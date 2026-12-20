@@ -1,4 +1,4 @@
-import { CirclePlay, Play } from "lucide-react";
+import { CirclePlay, Clapperboard } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
@@ -52,12 +52,12 @@ export function Demo() {
           </div>
 
           <div className="relative flex h-full flex-1 flex-col items-center justify-center gap-3 px-4 text-center sm:gap-4">
-            {/* Emplacement réservé : à remplacer par le lecteur vidéo quand la vidéo sera fournie. */}
+            {/* Emplacement réservé : aucune vidéo fictive n'est affichée. */}
             <span
               aria-hidden="true"
               className="flex size-14 items-center justify-center rounded-full bg-background text-foreground shadow-md ring-1 ring-foreground/10 sm:size-20"
             >
-              <Play className="size-6 translate-x-0.5 fill-current sm:size-8" />
+              <Clapperboard className="size-6 sm:size-8" />
             </span>
             <div className="max-w-md">
               <p className="text-sm font-semibold text-foreground sm:text-lg">

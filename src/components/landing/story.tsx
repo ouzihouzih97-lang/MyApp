@@ -26,7 +26,7 @@ export function Story() {
         </div>
 
         <div className="mx-auto mt-12 grid max-w-5xl gap-8 sm:mt-14 lg:grid-cols-[20rem_minmax(0,1fr)] lg:items-start lg:gap-12">
-          {/* Emplacement portrait : remplacer par la vraie photo du fondateur. */}
+          {/* Emplacement visuel : remplacer par un visuel officiel de MyApp. */}
           <Card className="relative mx-auto aspect-square w-full max-w-[17rem] gap-0 overflow-hidden rounded-3xl border-0 bg-muted/30 py-0 shadow-sm ring-1 ring-foreground/10 sm:max-w-xs lg:max-w-none">
             <div
               aria-hidden="true"
