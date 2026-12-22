@@ -33,7 +33,7 @@ export function Pricing() {
       aria-labelledby="pricing-title"
       className="relative py-20 sm:py-24 lg:py-28"
     >
-      <div className="mx-auto w-full max-w-6xl px-6 lg:px-8">
+      <div className="mx-auto w-full max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <Badge
             variant="outline"
@@ -61,19 +61,24 @@ export function Pricing() {
           </p>
         </div>
 
-        <div className="mx-auto mt-12 grid max-w-4xl items-stretch gap-6 sm:mt-14 md:grid-cols-2 lg:gap-8">
+        <div className="mx-auto mt-12 grid max-w-6xl grid-cols-1 items-stretch gap-x-6 gap-y-8 sm:mt-14 md:grid-cols-2 xl:max-w-none xl:grid-cols-4 xl:gap-x-5 xl:gap-y-5">
           {plans.map((plan) => (
-            <Card
-              key={plan.name}
-              className={cn(
-                "relative h-full gap-0 rounded-3xl py-0 shadow-sm",
-                plan.highlighted
-                  ? "bg-highlight/[0.08] shadow-lg shadow-highlight/20 ring-2 ring-highlight dark:bg-highlight/[0.06] dark:shadow-highlight/10 dark:ring-highlight/80"
-                  : "bg-card ring-1 ring-foreground/10",
-              )}
-            >
-              <CardHeader className="gap-2 px-6 pt-6 sm:px-8 sm:pt-8">
-                <div className="flex flex-wrap items-center justify-between gap-2">
+            <div key={plan.name} className="relative flex h-full flex-col">
+              {plan.badge ? (
+                <Badge className="absolute -top-3.5 left-1/2 z-10 h-7 -translate-x-1/2 rounded-full bg-primary px-3.5 text-xs font-semibold text-primary-foreground shadow-md shadow-primary/25">
+                  {plan.badge}
+                </Badge>
+              ) : null}
+
+              <Card
+                className={cn(
+                  "relative h-full gap-0 rounded-[1.5rem] bg-card py-0",
+                  plan.highlighted
+                    ? "shadow-xl shadow-growth/15 ring-2 ring-growth dark:shadow-growth/10 dark:ring-growth"
+                    : "shadow-sm shadow-brand/5 ring-1 ring-border/70",
+                )}
+              >
+                <CardHeader className="gap-1.5 px-6 pt-7 text-center sm:px-7 sm:pt-8">
                   <CardTitle
                     role="heading"
                     aria-level={3}
@@ -81,66 +86,61 @@ export function Pricing() {
                   >
                     {plan.name}
                   </CardTitle>
-                  {plan.badge ? (
-                    <Badge className="h-6 rounded-full bg-highlight px-2.5 text-xs font-semibold text-highlight-foreground">
-                      {plan.badge}
-                    </Badge>
-                  ) : null}
-                </div>
-                <p className="text-sm leading-relaxed text-muted-foreground">
-                  {plan.tagline}
-                </p>
-              </CardHeader>
-
-              <CardContent className="flex flex-1 flex-col px-6 pt-5 sm:px-8">
-                <div>
-                  <p className="text-3xl font-semibold tracking-tight sm:text-4xl">
-                    {formatPrice(plan.price)}
+                  <p className="text-sm leading-relaxed text-balance text-muted-foreground xl:min-h-[2.85rem]">
+                    {plan.tagline}
                   </p>
-                  <p className="mt-1 text-xs font-medium text-muted-foreground">
-                    {plan.priceNote}
-                  </p>
-                </div>
+                </CardHeader>
 
-                <ul className="mt-6 flex-1 space-y-3 border-t border-border/60 pt-6">
-                  {plan.features.map((feature) => (
-                    <li
-                      key={feature}
-                      className="flex gap-3 text-sm leading-relaxed text-foreground/90"
-                    >
-                      <span
-                        aria-hidden="true"
-                        className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-growth/10 text-growth dark:bg-growth/15"
+                <CardContent className="flex flex-1 flex-col px-6 pt-5 sm:px-7">
+                  <div className="text-center">
+                    <p className="text-3xl font-semibold tracking-tight tabular-nums sm:text-[2rem]">
+                      {formatPrice(plan.price)}
+                    </p>
+                    <p className="mt-1 text-xs font-medium text-muted-foreground">
+                      {plan.priceNote}
+                    </p>
+                  </div>
+
+                  <ul className="mt-6 flex-1 space-y-3 border-t border-border/60 pt-6">
+                    {plan.features.map((feature) => (
+                      <li
+                        key={feature}
+                        className="flex gap-3 text-sm leading-relaxed text-foreground"
                       >
-                        <Check className="size-3" strokeWidth={2.5} />
-                      </span>
-                      <span>{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-              </CardContent>
+                        <span
+                          aria-hidden="true"
+                          className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-growth/10 text-success-ink dark:bg-growth/15 dark:text-growth-ink"
+                        >
+                          <Check className="size-3" strokeWidth={2.75} />
+                        </span>
+                        <span>{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </CardContent>
 
-              <div className="px-6 pt-8 pb-6 sm:px-8 sm:pb-8">
-                <Button
-                  variant={plan.highlighted ? "default" : "outline"}
-                  size="lg"
-                  nativeButton={false}
-                  render={<a href={plan.cta.href} />}
-                  className={cn(
-                    "h-11 w-full rounded-full text-sm font-semibold",
-                    plan.highlighted &&
-                      "gap-2 shadow-lg shadow-primary/25 dark:shadow-primary/30",
-                  )}
-                >
-                  {plan.cta.label}
-                  <ArrowRight className="size-4" aria-hidden="true" />
-                </Button>
-              </div>
-            </Card>
+                <div className="px-6 pt-8 pb-6 sm:px-7 sm:pb-7">
+                  <Button
+                    variant={plan.highlighted ? "default" : "outline"}
+                    size="lg"
+                    nativeButton={false}
+                    render={<a href={plan.cta.href} />}
+                    className={cn(
+                      "h-11 w-full gap-2 rounded-full text-sm font-semibold",
+                      plan.highlighted &&
+                        "shadow-lg shadow-primary/25 dark:shadow-primary/30",
+                    )}
+                  >
+                    {plan.cta.label}
+                    <ArrowRight className="size-4" aria-hidden="true" />
+                  </Button>
+                </div>
+              </Card>
+            </div>
           ))}
         </div>
 
-        <div className="mt-10 flex flex-col items-center gap-2 text-center sm:mt-12">
+        <div className="mt-10 flex flex-col items-center gap-2.5 text-center sm:mt-12">
           <p className="flex items-center gap-2 text-sm font-semibold text-foreground sm:text-base">
             <span
               aria-hidden="true"
@@ -150,9 +150,9 @@ export function Pricing() {
             </span>
             {note}
           </p>
-          <p className="flex items-center gap-2 text-sm text-muted-foreground">
+          <p className="flex max-w-3xl items-start justify-center gap-2 text-sm leading-relaxed text-muted-foreground">
             <ShieldCheck
-              className="size-4 shrink-0 text-growth"
+              className="mt-0.5 size-4 shrink-0 text-success-ink dark:text-growth-ink"
               aria-hidden="true"
             />
             {reassurance}

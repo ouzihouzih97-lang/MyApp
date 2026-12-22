@@ -1,6 +1,7 @@
 // ENGAGEMENT DE TRANSPARENCE : aucun témoignage fictif n'est affiché.
 // Les premiers avis réels seront publiés après le pilote, avec l'accord des commerçants.
 export const transparencyContent = {
+  badge: "Notre engagement",
   quote:
     "Nous publierons ici uniquement de vrais retours de commerçants. Aucun témoignage fictif ne sera affiché pour donner une fausse impression d'utilisation.",
   author: {
@@ -202,6 +203,7 @@ export const pricingContent = {
 // STORYTELLING DE MARQUE : aucun fondateur fictif n'est présenté.
 // Cette histoire décrit la raison d'être du produit, pas une biographie inventée.
 export const storyContent = {
+  badge: "La raison d'être",
   title: {
     lead: "Pourquoi",
     highlight: "MyApp existe.",
@@ -234,6 +236,7 @@ export const demoContent = {
 } as const;
 
 export const solutionContent = {
+  badge: "Comment ça marche",
   title: {
     lead: "Votre solution expliquée en toute",
     highlight: "simplicité.",
@@ -265,6 +268,7 @@ export const solutionContent = {
 } as const;
 
 export const problemContent = {
+  badge: "Le constat",
   title: {
     lead: "Gérer votre commerce ne devrait pas être",
     highlight: "un casse-tête.",
@@ -297,8 +301,8 @@ export const problemContent = {
 
 export const heroContent = {
   title: {
-    lead: "Gérez votre commerce",
-    highlight: "simplement.",
+    lead: "Gérez votre commerce.",
+    highlight: "Simplement.",
   },
   description:
     "MyApp est l'assistant de gestion commerciale des commerçants sénégalais : ventes, stocks, dépenses et clients réunis dans une seule application simple, utilisable depuis votre téléphone.",

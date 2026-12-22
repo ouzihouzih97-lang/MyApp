@@ -1,4 +1,12 @@
-import { MessageCircleQuestion } from "lucide-react";
+import {
+  BadgePercent,
+  ChartNoAxesColumnIncreasing,
+  CircleHelp,
+  MessageCircleQuestion,
+  Rocket,
+  Smartphone,
+  Store,
+} from "lucide-react";
 
 import {
   Accordion,
@@ -9,6 +17,34 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { faqContent } from "@/content/landing";
+import { cn } from "@/lib/utils";
+
+const faqItemStyles = {
+  presentation: {
+    icon: CircleHelp,
+    tile: "bg-brand/10 text-brand-ink ring-brand/20 dark:bg-brand-ink/10 dark:text-brand-ink dark:ring-brand-ink/25",
+  },
+  public: {
+    icon: Store,
+    tile: "bg-growth/10 text-success-ink ring-growth/25 dark:bg-growth/15 dark:text-growth-ink dark:ring-growth/30",
+  },
+  competences: {
+    icon: Smartphone,
+    tile: "bg-info/10 text-info ring-info/25 dark:bg-info/15 dark:text-info dark:ring-info/30",
+  },
+  suivi: {
+    icon: ChartNoAxesColumnIncreasing,
+    tile: "bg-highlight/20 text-warning-ink ring-highlight/40 dark:bg-highlight/15 dark:text-highlight dark:ring-highlight/30",
+  },
+  prix: {
+    icon: BadgePercent,
+    tile: "bg-brand/10 text-brand-ink ring-brand/20 dark:bg-brand-ink/10 dark:text-brand-ink dark:ring-brand-ink/25",
+  },
+  demarrage: {
+    icon: Rocket,
+    tile: "bg-growth/10 text-success-ink ring-growth/25 dark:bg-growth/15 dark:text-growth-ink dark:ring-growth/30",
+  },
+} as const;
 
 export function Faq() {
   const { badge, title, description, items } = faqContent;
@@ -47,28 +83,45 @@ export function Faq() {
           </p>
         </div>
 
-        <Card className="mx-auto mt-10 max-w-3xl gap-0 rounded-3xl py-2 shadow-sm sm:mt-12 sm:py-3">
-          <Accordion
-            multiple={false}
-            defaultValue={[items[0].id]}
-            className="px-2 sm:px-3"
-          >
-            {items.map((item) => (
-              <AccordionItem
+        <Accordion
+          multiple={false}
+          defaultValue={[items[0].id]}
+          className="mx-auto mt-10 flex max-w-3xl flex-col gap-3 sm:mt-12"
+        >
+          {items.map((item) => {
+            const style = faqItemStyles[item.id];
+            const ItemIcon = style.icon;
+
+            return (
+              <Card
                 key={item.id}
-                value={item.id}
-                className="border-border/60 px-3 sm:px-5"
+                className="gap-0 rounded-2xl bg-card py-0 shadow-sm ring-1 ring-border/70 transition-shadow hover:shadow-md hover:ring-brand/25"
               >
-                <AccordionTrigger className="cursor-pointer items-center gap-4 py-4 text-left text-[0.9375rem] leading-snug font-medium hover:text-brand-ink hover:no-underline sm:py-5 sm:text-base">
-                  {item.question}
-                </AccordionTrigger>
-                <AccordionContent className="pb-4 text-sm leading-relaxed text-muted-foreground sm:pb-5 sm:text-[0.9375rem]">
-                  <p>{item.answer}</p>
-                </AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
-        </Card>
+                <AccordionItem value={item.id} className="border-0">
+                  <AccordionTrigger className="cursor-pointer items-center gap-3 rounded-2xl px-4 py-4 text-left text-[0.9375rem] leading-snug font-semibold hover:text-brand-ink hover:no-underline focus-visible:ring-inset sm:gap-4 sm:px-5 sm:py-5 sm:text-base">
+                    <span
+                      aria-hidden="true"
+                      className={cn(
+                        "flex size-9 shrink-0 items-center justify-center rounded-xl ring-1 sm:size-10",
+                        style.tile,
+                      )}
+                    >
+                      <ItemIcon
+                        className="size-4 sm:size-[1.125rem]"
+                        strokeWidth={2}
+                      />
+                    </span>
+                    <span className="min-w-0 flex-1">{item.question}</span>
+                  </AccordionTrigger>
+
+                  <AccordionContent className="px-4 pb-4 text-sm leading-relaxed text-muted-foreground sm:px-5 sm:pb-5 sm:text-[0.9375rem]">
+                    <p>{item.answer}</p>
+                  </AccordionContent>
+                </AccordionItem>
+              </Card>
+            );
+          })}
+        </Accordion>
       </div>
     </section>
   );
