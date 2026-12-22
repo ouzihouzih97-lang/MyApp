@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { NavLinks } from "@/components/layout/nav-links";
 import { SiteLogo } from "@/components/layout/site-logo";
 import { Badge } from "@/components/ui/badge";
@@ -72,14 +74,18 @@ export function SiteFooter() {
                 <p className="text-sm font-semibold tracking-tight text-white">
                   {legal.title}
                 </p>
-                <ul className="mt-4 flex flex-col gap-3 text-sm text-white/75">
+                <ul className="mt-4 flex flex-col gap-3 text-sm">
                   {legal.items.map((item) => (
-                    <li key={item}>{item}</li>
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        className="w-fit rounded-sm text-white/75 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+                      >
+                        {item.label}
+                      </Link>
+                    </li>
                   ))}
                 </ul>
-                <p className="mt-3 text-xs leading-relaxed text-white/70">
-                  {legal.note}
-                </p>
               </div>
 
               <div>

@@ -17,7 +17,7 @@ export const siteNavigation = {
   },
 } as const;
 
-// CONTENU PROVISOIRE : pages légales et réseaux sociaux pas encore disponibles.
+// CONTENU PROVISOIRE : réseaux sociaux pas encore disponibles.
 // À remplacer par les vrais liens avant la mise en production.
 export const siteFooter = {
   description:
@@ -26,11 +26,16 @@ export const siteFooter = {
   legal: {
     title: "Légal",
     items: [
-      "Mentions légales",
-      "Politique de confidentialité",
-      "Conditions générales d'utilisation",
+      { label: "Mentions légales", href: "/mentions-legales" },
+      {
+        label: "Politique de confidentialité",
+        href: "/politique-de-confidentialite",
+      },
+      {
+        label: "Conditions générales de vente",
+        href: "/conditions-generales-de-vente",
+      },
     ],
-    note: "Pages légales en préparation.",
   },
   social: {
     title: "Réseaux sociaux",
