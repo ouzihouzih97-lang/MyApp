@@ -19,8 +19,11 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
-    }
+  "@/db": ["./db/index.ts"],
+  "@/*": ["./src/*"]
+}
+    
+    
   },
   "include": [
     "next-env.d.ts",

@@ -66,7 +66,7 @@ export const testimonialTopicsContent = {
     "Aucun témoignage fictif n'est affiché. Les avis seront publiés avec l'accord des commerçants.",
   cta: {
     label: "Commencer gratuitement",
-    href: "/#inscription",
+    href: "/inscription",
   },
 } as const;
 
@@ -139,7 +139,7 @@ export const pricingContent = {
       features: ["Découverte de MyApp", "Besoins de base", "Premiers pas"],
       cta: {
         label: "Commencer gratuitement",
-        href: "/#inscription",
+        href: "/inscription",
       },
       highlighted: false,
     },
@@ -156,7 +156,7 @@ export const pricingContent = {
       ],
       cta: {
         label: "Choisir Starter",
-        href: "/#inscription",
+        href: "/inscription",
       },
       highlighted: false,
     },
@@ -173,7 +173,7 @@ export const pricingContent = {
       ],
       cta: {
         label: "Choisir Pro",
-        href: "/#inscription",
+        href: "/inscription",
       },
       highlighted: true,
     },
@@ -190,7 +190,7 @@ export const pricingContent = {
       ],
       cta: {
         label: "Choisir Business",
-        href: "/#inscription",
+        href: "/inscription",
       },
       highlighted: false,
     },
@@ -262,7 +262,7 @@ export const solutionContent = {
   ],
   cta: {
     label: "Commencer gratuitement",
-    href: "/#inscription",
+    href: "/inscription",
   },
   reassurance: "Aucune expérience technique requise",
 } as const;
@@ -313,7 +313,7 @@ export const heroContent = {
   ],
   cta: {
     label: "Commencer gratuitement",
-    href: "/#inscription",
+    href: "/inscription",
   },
   proof: {
     message: "Ventes, stocks, dépenses et clients réunis dans un seul outil.",

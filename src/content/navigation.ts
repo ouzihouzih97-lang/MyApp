@@ -13,7 +13,7 @@ export const siteNavigation = {
   ],
   cta: {
     label: "Commencer gratuitement",
-    href: "/#inscription",
+    href: "/inscription",
   },
 } as const;
 

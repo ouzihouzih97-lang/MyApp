@@ -17,7 +17,11 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 
-export function MobileNav() {
+type MobileNavProps = {
+  showCta?: boolean;
+};
+
+export function MobileNav({ showCta = true }: MobileNavProps) {
   const [open, setOpen] = useState(false);
 
   const close = () => setOpen(false);
@@ -73,9 +77,11 @@ export function MobileNav() {
           />
         </nav>
 
-        <div className="mt-auto border-t border-border/60 bg-muted/30 px-5 py-5">
-          <HeaderCta className="h-11 w-full gap-2 px-5" onClick={close} />
-        </div>
+        {showCta ? (
+          <div className="mt-auto border-t border-border/60 bg-muted/30 px-5 py-5">
+            <HeaderCta className="h-11 w-full gap-2 px-5" onClick={close} />
+          </div>
+        ) : null}
       </SheetContent>
     </Sheet>
   );
